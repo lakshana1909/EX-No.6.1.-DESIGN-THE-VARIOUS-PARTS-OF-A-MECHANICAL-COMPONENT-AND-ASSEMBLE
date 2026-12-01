@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -11,58 +11,28 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
-
-## INPUT: 
-
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
-
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
-
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+1.Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
+2.Create the base mounting plate using the given polygon profile with an overall length of 65.29 mm and height of 63.41 mm. Extrude it to a thickness of 4 mm.
+3.Sketch the first link component with two circular ends and connect them using a straight rectangular profile. Maintain an overall length of 55 mm, width of 10 mm and thickness of 4 mm.
+4.Create two circular holes of Ø6 mm at the ends of the link, maintaining a centre-to-centre distance of 45 mm.
+5.Design the gear linkage using a circular profile with an outer radius of 15 mm, centre hole radius of 3 mm and overall thickness of 4 mm.
+6.Create the gear teeth around the outer edge of the circular profile and maintain the small tooth details as shown in the drawing.
+7.Sketch the finger component with an overall length of 149.84 mm and width of 10 mm. Add the required bends and rounded edges using the specified radii of R3, R5 and R6.
+8.Create the required holes and connecting slots in the linkage components using the given dimensions, including Ø4 mm and Ø6 mm holes.
+9.Assemble the components by positioning the gears, links and finger parts using revolute joints. Ensure that the gear teeth are properly aligned and the links can rotate freely.
+10.Check the complete assembly, adjust the component positions to match the given isometric drawing and verify the overall dimensions of 125.85 mm length and 217.29 mm height.
 
 ## OUTPUT:
+
+<img width="1490" height="1055" alt="6 1 DIA" src="https://github.com/user-attachments/assets/20aa307a-8df0-4d44-bafc-a8d276a0e3ec" />
+<img width="1481" height="1062" alt="6_1_1ST_DAIGRAM_LAKSHANA" src="https://github.com/user-attachments/assets/48fa3e1a-8801-43fb-8f67-0f8e357e8734" />
+<img width="1484" height="1060" alt="6_1_2ND_DIA_LAKSHANA" src="https://github.com/user-attachments/assets/fb00cb23-8dce-4e6f-b887-14e3eef8abe1" />
+<img width="1477" height="1065" alt="6_1_3RD_DIA_LAKSHANA" src="https://github.com/user-attachments/assets/a6fdbc84-2982-4f45-aa30-35b7ba614651" />
+<img width="1482" height="1061" alt="6_1_4TH_DIA_LAKSHANA" src="https://github.com/user-attachments/assets/8f18b978-e819-42f4-977b-71a602ac5940" />
+<img width="1520" height="1034" alt="6_1_5TH_DIA_LAKSHANA" src="https://github.com/user-attachments/assets/70edaee6-49f1-484b-adbf-9e0523228887" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
